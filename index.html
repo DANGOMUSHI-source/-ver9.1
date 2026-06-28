@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>たけのこ Ver9</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="header">
+  <div class="logo">🫧</div>
+  <div>
+    <h1>たけのこ</h1>
+    <p></p>
+  </div>
+</header>
+
+<div class="searchWrap">
+<input id="search" placeholder="メーカー・型番・機能で検索">
+</div>
+<div id="glossarySearchResult"></div>
+
+
+
+<div class="sectionTitle">
+絞り込み
+</div>
+
+<div class="chips">
+
+<label>
+<input type="checkbox" value="Panasonic" class="makerCheck">
+Panasonic
+</label>
+
+<label>
+<input type="checkbox" value="Hitachi" class="makerCheck">
+日立
+</label>
+
+<label>
+<input type="checkbox" value="Toshiba" class="makerCheck">
+東芝
+</label>
+
+<label>
+<input type="checkbox" value="Sharp" class="makerCheck">
+シャープ
+</label>
+
+<label>
+<input type="checkbox" value="Aqua" class="makerCheck">
+AQUA
+</label>
+
+<label>
+<input type="checkbox" value="Hisense" class="makerCheck">
+Hisense
+</label>
+
+</div>
+
+<div class="chips">
+
+<label>
+<input type="checkbox" value="ドラム" class="typeCheck">
+ドラム式
+</label>
+
+<label>
+<input type="checkbox" value="縦型" class="typeCheck">
+縦型
+</label>
+
+</div>
+
+<div class="chips">
+
+<label>
+<input type="checkbox" value="7kg" class="capacityCheck">
+7kg
+</label>
+
+<label>
+<input type="checkbox" value="8kg" class="capacityCheck">
+8kg
+</label>
+
+<label>
+<input type="checkbox" value="10kg" class="capacityCheck">
+10kg
+</label>
+
+<label>
+<input type="checkbox" value="11kg" class="capacityCheck">
+11kg
+</label>
+
+<label>
+<input type="checkbox" value="12kg" class="capacityCheck">
+12kg
+</label>
+
+<label>
+<input type="checkbox" value="13kg" class="capacityCheck">
+13kg
+</label>
+
+</div>
+
+<div class="chips">
+
+<label>
+<input type="checkbox" value="○" class="autoDoseCheck">
+自動投入あり
+</label>
+
+<button onclick="advancedFilter()">
+絞り込み
+</button>
+
+</div>
+
+
+
+
+<div id="products"></div>
+<!-- 比較ページ -->
+<div id="comparePage" class="hidden">
+
+  <div class="card">
+    <h2>比較表</h2>
+    <div id="compareTable"></div>
+  </div>
+
+</div>
+
+<!-- AI相談 -->
+<div id="aiPage" class="hidden">
+
+  <div class="card">
+
+    <h2>AI相談</h2>
+
+  <textarea
+id="aiQuestion"
+placeholder="例：4人家族、乾燥を毎日使う、予算30万円"
+style="
+width:100%;
+height:120px;
+padding:14px;
+border:1px solid #d1d5db;
+border-radius:16px;
+font-size:16px;
+resize:none;
+box-sizing:border-box;
+margin-bottom:12px;">
+</textarea>
+
+<button class="addBtn"
+onclick="askAI()">
+送信
+</button>
+
+    <br><br>
+
+    <div id="aiAnswer" class="card">
+    回答がここに表示されます
+    </div>
+
+  </div>
+
+</div>
+
+<!-- 用語集 -->
+<div id="glossaryPage" class="hidden">
+
+  <div class="card">
+
+    <h2>用語集</h2>
+
+    <div id="glossaryList"></div>
+
+  </div>
+
+</div>
+
+<!-- 搬入診断 -->
+<div id="installPage" class="hidden">
+
+  <div class="card">
+
+    <h2>搬入診断(搬入経路も含めて最小の数値を入力)</h2>
+
+    <input id="panWidth" placeholder="幅(mm)">
+
+<br><br>
+
+<input id="panDepth" placeholder="奥行(mm)">
+
+<br><br>
+
+<input id="tapHeight" placeholder="蛇口高さ(mm)">
+
+<br><br>
+<button class="addBtn" onclick="checkInstall()">
+診断
+</button>
+
+
+<br><br>
+
+<div id="installResult"></div>
+    <br><br>
+
+    
+
+  </div>
+
+</div>
+<!-- 比較ページ -->
+
+
+
+
+
+
+</div>
+
+</div>
+<div id="compareBar" class="compareBar">
+<span id="compareCount">0台比較中</span>
+<button onclick="showPage('compare')">
+比較表を見る
+</button>
+</div>
+
+
+
+<nav class="bottomNav">
+
+<button class="nav-product"
+onclick="showPage('product')">
+<br>商品
+</button>
+
+<button class="nav-compare"
+onclick="showPage('compare')">
+<br>比較
+</button>
+
+<button class="nav-ai"
+onclick="showPage('ai')">
+<br>AI相談
+</button>
+
+<button class="nav-glossary"
+onclick="showPage('glossary')">
+<br>用語集
+</button>
+
+<button class="nav-install"
+onclick="showPage('install')">
+<br>搬入診断
+</button>
+
+</nav>
+
+
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,402 @@
+body{
+  margin:0;
+  background:#f5f7fb;
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+  padding-bottom:120px;
+  color:#1f2937;
+}
+
+.header{
+  display:flex;
+  gap:14px;
+  padding:20px;
+  background:#fff;
+  border-bottom:1px solid #e5e7eb;
+}
+
+.logo{
+  width:56px;
+  height:56px;
+  border-radius:18px;
+  background:#2f80ed;
+  color:#fff;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-size:28px;
+}
+
+h1{
+  margin:0;
+  font-size:28px;
+}
+
+.header p{
+  margin:4px 0 0;
+  color:#6b7280;
+}
+
+.searchWrap{
+  padding:16px;
+}
+
+input{
+  width:100%;
+  padding:16px;
+  border-radius:20px;
+  border:1px solid #dbe3ef;
+  background:white;
+  font-size:16px;
+}
+
+.sectionTitle{
+  padding:0 16px;
+  margin-top:8px;
+  margin-bottom:8px;
+  font-size:14px;
+  color:#6b7280;
+  font-weight:700;
+}
+
+.chips{
+  display:flex;
+  gap:10px;
+  overflow:auto;
+  padding:0 16px 10px;
+}
+
+.chips button{
+  border:none;
+  background:#e9eef5;
+  padding:10px 16px;
+  border-radius:999px;
+  white-space:nowrap;
+  font-weight:600;
+  cursor:pointer;
+}
+
+.chips button:hover{
+  background:#dbe6f5;
+}
+
+.card{
+  background:white;
+  border-radius:24px;
+  margin:16px;
+  padding:20px;
+  box-shadow:
+  0 2px 8px rgba(0,0,0,.05),
+  0 8px 24px rgba(0,0,0,.04);
+}
+
+.card h3{
+  margin:0;
+  color:#6b7280;
+  font-size:16px;
+}
+
+.card h2{
+  margin:6px 0 14px;
+  font-size:28px;
+}
+
+.tags{
+  display:flex;
+  flex-wrap:wrap;
+  gap:8px;
+  margin-bottom:12px;
+}
+
+.tags span{
+  background:#eef2f7;
+  border-radius:999px;
+  padding:7px 12px;
+  font-size:13px;
+}
+
+.card p{
+  line-height:1.7;
+  color:#4b5563;
+}
+
+.price{
+  color:#2f80ed;
+  font-size:38px;
+  font-weight:700;
+  margin:16px 0;
+}
+
+.addBtn{
+  width:100%;
+  border:none;
+  border-radius:16px;
+  padding:16px;
+  background:#2f80ed;
+  color:white;
+  font-size:16px;
+  font-weight:700;
+  cursor:pointer;
+}
+
+.addBtn:hover{
+  background:#1f6ed8;
+}
+
+.compareBar{
+  position:fixed;
+  left:16px;
+  right:16px;
+  bottom:80px;
+  background:white;
+  border-radius:22px;
+  padding:14px 18px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  box-shadow:0 6px 20px rgba(0,0,0,.15);
+}
+
+.compareBar button{
+  border:none;
+  background:#2f80ed;
+  color:white;
+  padding:12px 18px;
+  border-radius:14px;
+  font-weight:bold;
+}
+
+.bottomNav{
+  position:fixed;
+  bottom:0;
+  left:0;
+  right:0;
+  background:white;
+  border-top:1px solid #e5e7eb;
+  display:flex;
+  justify-content:space-around;
+  padding:12px 0;
+}
+
+.bottomNav button{
+  border:none;
+  background:none;
+  font-size:14px;
+  color:#6b7280;
+  font-weight:600;
+}
+
+.bottomNav button:first-child{
+  color:#2f80ed;
+}
+
+.modal{
+  position:fixed;
+  inset:0;
+  background:rgba(0,0,0,.5);
+}
+
+.hidden{
+  display:none;
+}
+
+.modalBody{
+  background:white;
+  width:95%;
+  max-height:90vh;
+  overflow:auto;
+  margin:20px auto;
+  padding:20px;
+  border-radius:24px;
+}
+
+table{
+  width:100%;
+  border-collapse:collapse;
+}
+
+th{
+  background:#f3f8ff;
+}
+
+td,th{
+  border:1px solid #e5e7eb;
+  padding:12px;
+  text-align:left;
+}
+
+tr:nth-child(even){
+  background:#fafcff;
+}
+.specBox{
+margin-top:12px;
+padding:12px;
+background:#f8fafc;
+border-radius:14px;
+}
+
+.specRow{
+display:flex;
+justify-content:space-between;
+padding:6px 0;
+border-bottom:1px solid #e5e7eb;
+}
+
+.specRow:last-child{
+border-bottom:none;
+}
+
+.recommendBox{
+margin-top:12px;
+padding:12px;
+background:#eff6ff;
+border-radius:14px;
+color:#1d4ed8;
+font-weight:600;
+}
+
+.featureBox{
+margin-top:10px;
+padding:12px;
+background:#f3f4f6;
+border-radius:14px;
+}
+#installResult{
+
+margin-top:16px;
+
+padding:16px;
+
+background:#f8fafc;
+
+border-radius:16px;
+
+font-weight:bold;
+
+line-height:1.8;
+
+}
+.officialBtn{
+display:block;
+text-align:center;
+text-decoration:none;
+margin-top:12px;
+margin-bottom:10px;
+padding:14px;
+background:#374151;
+color:white;
+border-radius:14px;
+font-weight:bold;
+}
+
+.officialBtn:hover{
+opacity:.9;
+}
+.removeBtn{
+background:#ff4d4d;
+color:white;
+border:none;
+padding:4px 8px;
+border-radius:6px;
+cursor:pointer;
+}
+.bottomNav{
+position:fixed;
+bottom:0;
+left:0;
+width:100%;
+display:flex;
+background:#fff;
+box-shadow:0 -2px 12px rgba(0,0,0,0.15);
+z-index:999;
+}
+
+.bottomNav button{
+flex:1;
+border:none;
+padding:12px 4px;
+font-size:13px;
+font-weight:bold;
+color:#222;
+cursor:pointer;
+margin:2px;
+border-radius:12px 12px 0 0;
+}
+
+.nav-product{
+background:#2563eb;
+}
+
+.nav-compare{
+background:#10b981;
+}
+
+.nav-ai{
+background:#8b5cf6;
+}
+
+.nav-glossary{
+background:#f59e0b;
+}
+
+.nav-install{
+background:#ef4444;
+}
+
+.bottomNav button:hover{
+filter:brightness(1.1);
+}
+.bottomNav button{
+flex:1;
+border:none;
+padding:14px 4px;
+font-size:14px;
+font-weight:bold;
+color:white;
+cursor:pointer;
+margin:2px;
+border-radius:16px 16px 0 0;
+box-shadow:0 2px 8px rgba(0,0,0,0.2);
+}
+.nav-product{
+background:#2563eb;
+}
+
+.nav-compare{
+background:#10b981;
+}
+
+.nav-ai{
+background:#8b5cf6;
+}
+
+.nav-glossary{
+background:#f59e0b;
+}
+
+.nav-install{
+background:#ef4444;
+}
+.nav-product{
+background:#2563eb !important;
+color:white !important;
+}
+
+.nav-compare{
+background:#10b981 !important;
+color:white !important;
+}
+
+.nav-ai{
+background:#8b5cf6 !important;
+color:white !important;
+}
+
+.nav-glossary{
+background:#f59e0b !important;
+color:white !important;
+}
+
+.nav-install{
+background:#ef4444 !important;
+color:white !important;
+}
